@@ -1,0 +1,4 @@
+PROJECT/
+Backend/node_modules/
+Backend/.env
+*.exe
